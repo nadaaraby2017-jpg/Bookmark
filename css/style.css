@@ -1,0 +1,78 @@
+body {
+  background-color: #fcebd0; 
+  font-family:Arial, sans-serif;
+  color: #333;
+}
+
+.title {
+  font-family: 'pacifico',cursive; 
+  font-size: 50px;
+  color: #2d2d2d;
+  position: relative;
+  text-shadow:4px 4px 0 #f4a261;
+  display: inline-block; 
+}
+.title::after {
+  content: "Bookmarker";
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  color: #f4a259; 
+  z-index: -1;
+} 
+
+
+.divider {
+  border: none;
+  border-top: 2px dotted #333;
+  margin: 20px 0;
+}
+
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #198754;
+}
+
+
+.form-control {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-shadow: none !important;
+}
+.btn-submit {
+  background-color: #d9534f; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+.btn-submit:hover {
+  background-color: #c9302c;
+}
+
+.table {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.table thead th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+.btn-visit {
+  background: #198754;
+  color: #fff;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+}
+.btn-delete {
+  background: #d9534f;
+  color: #fff;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+} 

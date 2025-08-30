@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ======bootstrap======== -->
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <!-- =========css========= -->
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- ======fontawesome=========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+ <body>
+  <div class="container py-4">
+    <h1 class="text-center mb-4">Bookmarker</h1>
+    <hr class="divider">
+    <h3 class="subtitle text-center mb-4">
+      <i class="fa-solid fa-bookmark text-success"></i>
+      Bookmark your favorite sites
+      <i class="fa-solid fa-bookmark text-success"></i>
+    </h3>
+    <hr class="divider">
+    <div class="mb-4">
+      <div class="mb-3">
+        <label for="siteName" class="form-label fw-bold">
+          <i class="fa-solid fa-book-bookmark"></i> Site Name
+        </label>
+        <input type="text" id="siteName" class="form-control" placeholder="Bookmark Name">
+      </div>
+      <div class="mb-3">
+        <label for="siteURL" class="form-label fw-bold">
+          <i class="fa-solid fa-link"></i> Site URL
+        </label>
+        <input type="text" id="siteURL" class="form-control" placeholder="Website URL">
+      </div>
+      <div class="text-center">
+        <button class="btn btn-submit px-5" onclick="addBookmark()">Submit</button>
+      </div>
+    </div>
+    <div class="table-responsive">
+      <table class="table text-center align-middle table-bordered">
+        <thead class="table-light">
+          <tr>
+            <th>Index</th>
+            <th>Website Name</th>
+            <th>Visit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody id="tableContent"></tbody>
+      </table>
+    </div>
+  </div>  
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
